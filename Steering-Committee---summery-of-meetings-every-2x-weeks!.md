@@ -7,9 +7,6 @@ to
 10:30
 
 ***
-
-Meeting Summary Latest to Oldest  *note in the use dates are in the format year month day:
-
 # 2021 Jan 18th 
 **Meeting 005**
 
