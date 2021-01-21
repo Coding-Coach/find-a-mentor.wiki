@@ -8,9 +8,23 @@ to
 
 ***
 
-Latest to Oldest Meeting Summary *note in the use dates are in the format year month day:
-| Date | Issues | resolutions |
-| 2021 Jan 18th |  aa | aa |
+Meeting Summary Latest to Oldest  *note in the use dates are in the format year month day:
+
+# 2021 Jan 18th 
+**Meeting 005**
+
+Ways to generate revenue:
+
+- Recommend mentors for prospective employers 
+- Take on projects for the cc community to build
+- Paid pathways for students for example pay a rate for 10 hrs a month for this rate, for 20 hrs this rate, etc.
+
+next tasks for CC's dev
+- a calendar (down and dirty) to show global fixed meetings from mentors, for example, Brown bag / ExploreJS. This was proposed to use the least difficult method to facilitate a way of members outlining their times and what they cover. 
+
+
+
+
 
 2020 Dec 
 
