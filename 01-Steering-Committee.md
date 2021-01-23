@@ -27,7 +27,8 @@ next tasks for CC's dev
 **Meeting 003 Happy new year!**
 need for this meeting?
 - agreed to keep every 2 weeks those who show up will show up
-- bo's confusion of how the deployment cycle works, i.e. what's the purpose of /Me? why not have a live sandbox / testing server?
+- Bo's confusion of how the deployment cycle works, i.e. what's the purpose of /Me? why not have a live sandbox / testing server?
+- Bo's complaining about getting up to speed and normal confusion to a new project / he agreed to try to organize better.
 
 
 ***
