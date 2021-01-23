@@ -1,4 +1,4 @@
-Welcome to the find-a-mentor wiki!
+# Welcome to the find-a-mentor wiki!
 
 Our slack is quite extensive with an active community so please watch this video for an overview of what's available on slack and where to ask questions related to your technology or area of inquiry. [like to video]
 
