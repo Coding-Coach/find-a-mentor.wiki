@@ -9,7 +9,7 @@ Monday's (GMT-06:00) US Central Time - Mexico City
 from: 09:30 to 10:30
 
 ***
-# 004 2021 Jan 18th 
+# 2021 Jan 18th 
 **Meeting 004**
 
 Ways to generate revenue:
@@ -23,7 +23,7 @@ next tasks for CC's dev
 
 
 ***
-# 003 2021 Jan 04th 
+# 2021 Jan 04th 
 **Meeting 003 Happy new year!**
 need for this meeting?
 - agreed to keep every 2 weeks those who show up will show up
@@ -31,7 +31,7 @@ need for this meeting?
 
 
 ***
-# 02 2020 Dec 07th 
+# 2020 Dec 07th 
 **Meeting 002**
 
 Minutes Meeting #02 - Coding Coach Dec 7th 2020
@@ -66,7 +66,7 @@ How do we know what is working currently in CC?
 ACTION ITEMS?
 
 ***
-# 001 2020 Nov 23rd 
+# 2020 Nov 23rd 
 **Meeting 001**
 
 Minutes - Coding Coach Nov 2020
