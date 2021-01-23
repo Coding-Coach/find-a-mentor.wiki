@@ -5,7 +5,7 @@ You need to join our slack. Our Slack is quite extensive with an active communit
 The, current overview of our processes for developing and improving the Coding Coach website:
 
 ## 1.0 Concepting stage
-- 1.01 Come to the steering committee. We meet every 2 weeks [slack channel link](https://coding-coach.slack.com/archives/C01F9E0H1B7 target="_blank")
+- 1.01 Come to the steering committee. We meet every 2 weeks [slack channel link](https://coding-coach.slack.com/archives/C01F9E0H1B7 {:target="_blank"})
   - Agenda for the upcoming meeting!
   - [Summary of previous meetings](#)
 - 1.02 Write up/design your ideas in our google docs directory! [link here](#)
