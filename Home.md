@@ -1,6 +1,6 @@
 # Welcome to the find-a-mentor wiki!
 
-Our slack is quite extensive with an active community so please watch this video for an overview of what's available on slack and where to ask questions related to your technology or area of inquiry. [like to video]
+You need to join our slack. Our Slack is quite extensive with an active community so please watch this [video](#) for an overview of what's available on slack and where to ask questions related to your technology or area of inquiry. 
 
 Our process for developing and improving the Coding Coach website:
 
