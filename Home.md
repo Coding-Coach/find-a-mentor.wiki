@@ -10,8 +10,8 @@ The, current overview of our processes for developing and improving the Coding C
   - [Summary of previous meetings](https://github.com/Coding-Coach/find-a-mentor/wiki/1.01-Steering-Committee)
 - 1.02 Write up/design your ideas in our google docs directory! [link here](#)
   - Design/Wireframes
-    - Figma [link here](#)
-    - inVision [link here](#) in the process of moving this to Figma
+    - Figma [link here](https://www.figma.com/file/PQOnSzuv1ewA3bgV9nXYNP/Mentorships-App?node-id=362%3A1547)
+    - inVision [link here](https://codingcoach.invisionapp.com/prototype/coding-coach-app-ck30g80zl0049j901a2gfsqbf?linkshare=urlcopied&v=Qqv%2BCuo08%2Bb%2FTJMllfVbZw%3D%3D) in the process of moving this to Figma
 
 
 ## 2.0 Approved stuff / production
@@ -20,9 +20,9 @@ The, current overview of our processes for developing and improving the Coding C
 - 2.02 Issues will be created on GitHub from our bi-weekly Sprints for either front or back-end.
 - Front-end 
    - Slack channel [link here](https://coding-coach.slack.com/archives/CCQDTKZC2)
-   - Front-end Git repository [link here](#)
+   - Front-end Git repository [link here](https://github.com/Coding-Coach/find-a-mentor)
 - Back-end API 
    - Slack channel [link here](https://coding-coach.slack.com/archives/CCPS7NR0R)
-   - Back-end Git Here [link here](#)
+   - Back-end Git Here [link here](https://github.com/Coding-Coach/find-a-mentor-api)
 
 
