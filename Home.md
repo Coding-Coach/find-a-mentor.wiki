@@ -7,7 +7,7 @@ The, current overview of our processes for developing and improving the Coding C
 ## 1.0 Concepting stage
 - 1.01 Come to the steering committee. We meet every 2 weeks [slack channel link](https://coding-coach.slack.com/archives/C01F9E0H1B7)
   - Agenda for the upcoming meeting!
-  - [Summary of previous meetings](#)
+  - [Summary of previous meetings](https://github.com/Coding-Coach/find-a-mentor/wiki/1.01-Steering-Committee)
 - 1.02 Write up/design your ideas in our google docs directory! [link here](#)
   - Design/Wireframes
     - Figma [link here](#)
